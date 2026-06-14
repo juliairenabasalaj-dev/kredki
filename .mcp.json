@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "unframer": {
+      "type": "http",
+      "url": "https://mcp.unframer.co/mcp?id=1fe1b283e45f4497b37d31fb5eead1b0c34cae337d13921c92c339b05469d061&secret=NzzENIeEmZhpHp5R7esY7v4PyhloXHGt"
+    }
+  }
+}
